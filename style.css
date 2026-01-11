@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+  background-color: rgba(217, 197, 173, 0.2);
+  font-family: arial, sans-serif;
+  color: rgb(56, 42, 52);
+  font-size: 12pt;
+  line-height: 1em;
+  font-family: "Libre Franklin", sans-serif;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1, h2, h3 {
+  color: #B7392E;
+  font-family: "Playfair Display", serif;
+  margin-top: 0;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(56, 42, 52);
+}
+
+.card-white {
+  background-color: white;
+  padding: 15px 0;
+  margin: 20px auto;
+  border-style: none;
+  box-shadow: 5px 5px 5px rgba(13,5,0,0.1);
+  border-radius: 2px;
+  width: 75%;
+}
+
+#profile_photo {
+  width: 150px;
+  height: auto;
+}
+
+.text-centered {
+  text-align: center;
+}
+
+.img-circle {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.list-inline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 10px;
+}
+
+.list-inline i {
+  font-size: 28pt;
+}
+
+
+.list-inline i:hover {
+  font-weight: bold;
+  color: #B7392E;
+}
+
+.btn-grey {
+  background-color: rgb(56, 42, 52);
+  padding: 10px 5px;
+  border-radius: 4px;
+  width: 15%;
+  margin: 0 auto;
+}
+
+.btn-grey a {
+  color: white;
+}
+
+.btn-grey:hover {
+  background-color: #B7392E;
+}
+
+.container {
+  width: 700px;
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 350px;
+  }
+  .card-white {
+    width: 100%;
+  }
+}
